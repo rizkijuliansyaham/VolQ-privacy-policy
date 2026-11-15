@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Kebijakan Privasi — VolQ</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #5c5c5c;
+      --accent: #0b6e4f;
+      --border: #e2e2e2;
+      --card: #f7f9f8;
+      --maxw: 820px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121414;
+        --fg: #e8eae9;
+        --muted: #9aa0a0;
+        --accent: #3ddc97;
+        --border: #2a2d2d;
+        --card: #1a1d1d;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 72px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 8px; }
+    h1 { font-size: 1.7rem; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+    h3 { font-size: 1.02rem; margin: 20px 0 4px; }
+    p, li { color: var(--fg); }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    a { color: var(--accent); }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    .lang-toggle {
+      display: inline-flex; gap: 0; border: 1px solid var(--border);
+      border-radius: 999px; overflow: hidden; margin-top: 14px;
+    }
+    .lang-toggle button {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 7px 18px; font-size: 0.9rem; cursor: pointer; font-weight: 600;
+    }
+    .lang-toggle button.active { background: var(--accent); color: #fff; }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    footer { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 16px; }
+    code { background: var(--card); padding: 1px 6px; border-radius: 5px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Kebijakan Privasi — VolQ</h1>
+      <p class="muted">Terakhir diperbarui: 15 November 2026 · Last updated: November 15, 2026</p>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-id" class="active" onclick="setLang('id')">Bahasa Indonesia</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== BAHASA INDONESIA ===================== -->
+    <section data-lang="id" class="visible">
+      <h2>1. Pendahuluan</h2>
+      <p>VolQ ("Aplikasi") adalah aplikasi utilitas pengatur volume suara (Media, Dering, Notifikasi, Alarm, Panggilan) dan mode suara (<em>Bunyi</em>, <em>Getar</em>, <em>Diam</em>) melalui aplikasi, panel notifikasi permanen, serta tombol melayang (<em>floating overlay</em>) yang dikembangkan oleh <strong>devQ</strong> ("kami"). Kebijakan Privasi ini menjelaskan informasi apa yang diproses saat kamu memakai Aplikasi, untuk apa informasi itu dipakai, dan pilihan yang kamu miliki. Dengan memakai Aplikasi, kamu menyetujui kebijakan ini.</p>
+
+      <h2>2. Ringkasan</h2>
+      <ul>
+        <li>Aplikasi tidak memerlukan akun atau login.</li>
+        <li>Kami tidak meminta nama, email, nomor telepon, atau identitas pribadi lain untuk memakai Aplikasi.</li>
+        <li>Aplikasi menampilkan iklan dari pihak ketiga (<strong>Google AdMob</strong>), yang dapat memproses data perangkat tertentu (lihat bagian 5).</li>
+        <li>Izin notifikasi, tampil di atas aplikasi lain (<em>overlay</em>), dan akses Jangan Ganggu (<em>Do Not Disturb</em>) bersifat opsional dan hanya dipakai sesuai fitur yang kamu aktifkan.</li>
+        <li>Kami tidak menjual data pribadimu.</li>
+      </ul>
+
+      <h2>3. Informasi yang Kami Kumpulkan</h2>
+      <p><strong>Data yang kami kumpulkan sendiri.</strong> Kami tidak mengumpulkan atau menyimpan data pribadi pengguna di server milik kami. Karena tidak ada sistem login, kami tidak memiliki akun, profil, maupun riwayat pribadi pengguna.</p>
+      <p><strong>Data yang tersimpan di perangkatmu.</strong> Aplikasi menyimpan preferensi pengaturan secara lokal di perangkatmu, termasuk pilihan bahasa, tema tampilan, status aktif notifikasi kontrol volume, status &amp; tipe tombol <em>overlay</em> (Panel VolQ atau Volume Android), saluran volume utama pilihan, serta level volume terakhir sebelum dibisukan (<em>mute</em>). Data ini hanya berada di perangkatmu dan terhapus saat Aplikasi di-uninstall atau datanya dibersihkan.</p>
+      <p><strong>Data yang diproses oleh pihak ketiga.</strong> Layanan iklan yang tertanam di Aplikasi dapat mengumpulkan data secara otomatis, seperti ID iklan perangkat (Advertising ID), alamat IP, informasi perangkat dan sistem operasi, serta data interaksi dengan iklan (lihat bagian 5).</p>
+
+      <h2>4. Izin Aplikasi dan Penggunaannya</h2>
+      <ul>
+        <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code>)</strong> — opsional (Android 13+), digunakan untuk menampilkan panel kontrol volume dan mode suara permanen di bilah notifikasi agar kamu dapat mengatur suara tanpa membuka Aplikasi.</li>
+        <li><strong>Tampil di Atas Aplikasi Lain (<code>SYSTEM_ALERT_WINDOW</code>) &amp; Layanan Latar Depan (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>)</strong> — opsional, hanya digunakan jika kamu mengaktifkan fitur <em>Tombol Volume Melayang (Overlay)</em> agar tombol bantu pengatur volume tetap tampil dan dapat digeser di atas layar aplikasi lain.</li>
+        <li><strong>Akses Jangan Ganggu / Do Not Disturb (<code>ACCESS_NOTIFICATION_POLICY</code>)</strong> — opsional, diperlukan oleh sistem Android agar Aplikasi dapat mengubah mode dering perangkat ke mode <em>Diam (Silent)</em> atau kembali ke mode <em>Bunyi/Getar</em>.</li>
+        <li><strong>Mulai Saat Perangkat Menyala (<code>RECEIVE_BOOT_COMPLETED</code>)</strong> — digunakan untuk memulihkan kembali notifikasi kontrol volume dan/atau tombol <em>overlay</em> sesuai pengaturan terakhir setelah perangkat dinyalakan ulang.</li>
+        <li><strong>Akses Internet (<code>INTERNET</code>) &amp; ID Iklan</strong> — digunakan untuk memuat dan menampilkan iklan melalui Google AdMob serta memfasilitasi fitur ulasan aplikasi di Google Play.</li>
+      </ul>
+      <p>Aplikasi tidak mengakses kontak, kamera, mikrofon (rekaman suara), lokasi GPS, galeri foto, maupun pesanmu.</p>
+
+      <h2>5. Iklan dan Layanan Pihak Ketiga</h2>
+      <p>Untuk mendukung pengembangan dan pemeliharaan Aplikasi, VolQ menggunakan layanan pihak ketiga berikut:</p>
+      <ul>
+        <li><strong>Google AdMob</strong> — menampilkan iklan (termasuk iklan pembuka aplikasi, banner, serta iklan berbonus/video dukungan). Layanan ini dapat menggunakan ID iklan perangkat dan informasi perangkat untuk menampilkan iklan, mengukur performanya, mencegah penipuan, dan, jika kamu mengizinkan, menampilkan iklan yang dipersonalisasi.</li>
+        <li><strong>Google Play In-App Review</strong> — memfasilitasi pemberian rating dan ulasan aplikasi langsung melalui layanan resmi Google Play.</li>
+      </ul>
+      <ul>
+        <li>Kebijakan Privasi Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Cara Google menggunakan data dari aplikasi mitra: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+      </ul>
+      <p>Untuk pengguna di Wilayah Ekonomi Eropa (EEA), Inggris, dan wilayah lain yang mewajibkannya, Aplikasi dapat menampilkan formulir persetujuan sebelum iklan ditampilkan.</p>
+
+      <h2>6. Cara Kami Menggunakan Informasi</h2>
+      <p>Informasi yang diproses digunakan semata-mata untuk menjalankan fungsi kontrol volume dan mode suara di perangkatmu, menyimpan preferensi tampilan, menjaga layanan notifikasi &amp; tombol <em>overlay</em> tetap berjalan sesuai pilihanmu, serta menampilkan iklan guna membiayai pengembangan Aplikasi.</p>
+
+      <h2>7. Penyimpanan dan Keamanan</h2>
+      <p>Seluruh preferensi pengaturan volume dan aplikasi disimpan secara lokal di perangkatmu. Komunikasi jaringan ke layanan pihak ketiga (Google AdMob &amp; Google Play) menggunakan protokol terenkripsi (HTTPS). Kami berupaya menjaga keamanan Aplikasi, tetapi tidak ada metode penyimpanan atau transmisi data yang sepenuhnya bebas risiko.</p>
+
+      <h2>8. Pilihan dan Hakmu</h2>
+      <ul>
+        <li><strong>Mengelola izin sistem</strong> — kamu dapat mematikan notifikasi permanen, menonaktifkan tombol <em>overlay</em>, atau mencabut izin Notifikasi, Tampil di Atas Aplikasi Lain, maupun Akses Jangan Ganggu kapan saja melalui menu Pengaturan di dalam Aplikasi atau melalui Setelan perangkat Android.</li>
+        <li><strong>Mematikan personalisasi iklan</strong> — buka Setelan perangkat &gt; Google &gt; Iklan, lalu pilih untuk menonaktifkan personalisasi iklan atau mereset/menghapus ID iklan perangkatmu.</li>
+        <li><strong>Menghapus data lokal</strong> — hapus data Aplikasi melalui Setelan perangkat atau uninstall Aplikasi untuk menghapus seluruh preferensi yang tersimpan di perangkat.</li>
+        <li><strong>Hak atas data pribadi</strong> — sesuai hukum yang berlaku (misalnya UU Pelindungan Data Pribadi di Indonesia dan GDPR di Eropa), kamu dapat meminta informasi, koreksi, atau penghapusan terkait data pribadimu. Karena kami tidak menyimpan data pribadi di server kami, permintaan terkait data iklan dapat dikelola melalui pengaturan akun/iklan Google.</li>
+      </ul>
+
+      <h2>9. Privasi Anak</h2>
+      <p>Aplikasi tidak ditujukan secara khusus untuk anak di bawah usia 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi dari mereka. Jika kamu orang tua atau wali dan mengetahui anakmu memberikan data pribadi, hubungi kami agar kami dapat menanganinya.</p>
+
+      <h2>10. Perubahan Kebijakan</h2>
+      <p>Kami dapat memperbarui kebijakan ini dari waktu ke waktu. Versi terbaru akan ditampilkan di halaman ini beserta tanggal pembaruannya. Dengan terus memakai Aplikasi setelah perubahan, kamu dianggap menyetujui kebijakan yang diperbarui.</p>
+
+      <h2>11. Hubungi Kami</h2>
+      <p>Jika ada pertanyaan tentang kebijakan ini, hubungi:</p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </section>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <section data-lang="en">
+      <h2>1. Introduction</h2>
+      <p>VolQ ("App") is an audio volume (Media, Ringtone, Notification, Alarm, Call) and sound mode (<em>Sound</em>, <em>Vibrate</em>, <em>Silent</em>) utility app with a persistent notification controller and floating overlay button developed by <strong>devQ</strong> ("we"). This Privacy Policy explains what information is processed when you use the App, how it is used, and the choices you have. By using the App, you agree to this policy.</p>
+
+      <h2>2. Summary</h2>
+      <ul>
+        <li>The App does not require an account or login.</li>
+        <li>We do not ask for your name, email, phone number, or other personal identity to use the App.</li>
+        <li>The App displays ads from a third party (<strong>Google AdMob</strong>), which may process certain device data (see section 5).</li>
+        <li>Notification, Display Over Other Apps (overlay), and Do Not Disturb permissions are optional and used only when you enable the corresponding features.</li>
+        <li>We do not sell your personal data.</li>
+      </ul>
+
+      <h2>3. Information We Collect</h2>
+      <p><strong>Data we collect ourselves.</strong> We do not collect or store personal user data on our own servers. Because there is no login system, we have no user accounts, profiles, or personal history.</p>
+      <p><strong>Data stored on your device.</strong> The App stores your preferences locally on your device, including language, theme, ongoing volume notification toggle, floating overlay toggle &amp; button type (VolQ Panel or Android Volume), preferred primary audio stream, and previous volume levels before muting. This data stays on your device and is removed when you uninstall the App or clear its data.</p>
+      <p><strong>Data processed by third parties.</strong> The advertising SDK integrated into the App may automatically collect data such as your device's Advertising ID, IP address, device and operating system information, and ad interaction events (see section 5).</p>
+
+      <h2>4. Permissions and How They Are Used</h2>
+      <ul>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong> — optional (Android 13+), used to display persistent volume and sound mode controls in the notification shade so you can adjust audio without opening the App.</li>
+        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>) &amp; Foreground Service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>)</strong> — optional, used only when you enable the <em>Floating Volume Button (Overlay)</em> so the assistive volume button remains accessible over other apps.</li>
+        <li><strong>Do Not Disturb Access (<code>ACCESS_NOTIFICATION_POLICY</code>)</strong> — optional, required by Android so the App can switch your device into or out of <em>Silent</em> mode.</li>
+        <li><strong>Run at Startup (<code>RECEIVE_BOOT_COMPLETED</code>)</strong> — used to restore your volume control notification and/or floating overlay button after your device restarts, according to your saved preferences.</li>
+        <li><strong>Internet Access (<code>INTERNET</code>) &amp; Advertising ID</strong> — used to load and display ads via Google AdMob and support Google Play In-App Review.</li>
+      </ul>
+      <p>The App does not access your contacts, camera, microphone (audio recording), GPS location, photos, or messages.</p>
+
+      <h2>5. Ads and Third-Party Services</h2>
+      <p>To support the development and maintenance of the App, VolQ uses the following third-party services:</p>
+      <ul>
+        <li><strong>Google AdMob</strong> — displays ads (including app open, banner, rewarded interstitial, and optional support rewarded video ads). This service may use your device's advertising ID and device information to serve ads, measure ad performance, prevent fraud, and, where permitted, show personalized ads.</li>
+        <li><strong>Google Play In-App Review</strong> — allows you to rate and review the App directly through Google Play.</li>
+      </ul>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+      </ul>
+      <p>For users in the European Economic Area (EEA), the United Kingdom, and other regions where required, the App may display a consent form before serving ads.</p>
+
+      <h2>6. How We Use Information</h2>
+      <p>Processed information is used solely to provide volume and sound mode controls on your device, save your local UI preferences, keep the notification and overlay services running according to your settings, and display ads to support ongoing App development.</p>
+
+      <h2>7. Storage and Security</h2>
+      <p>All volume and App preferences are stored locally on your device. Network traffic to third-party services (Google AdMob &amp; Google Play) uses encrypted connections (HTTPS). We work to keep the App secure, but no method of storage or transmission is completely risk-free.</p>
+
+      <h2>8. Your Choices and Rights</h2>
+      <ul>
+        <li><strong>Managing system permissions</strong> — you can turn off the persistent notification or floating overlay at any time inside the App's Settings, or revoke Notification, Display Over Other Apps, and Do Not Disturb permissions in your Android device Settings.</li>
+        <li><strong>Turning off ad personalization</strong> — open your device Settings &gt; Google &gt; Ads, then opt out of ad personalization or reset/delete your advertising ID.</li>
+        <li><strong>Deleting local data</strong> — clear the App's storage in your device Settings or uninstall the App to delete all locally stored preferences.</li>
+        <li><strong>Rights over personal data</strong> — under applicable law (for example, Indonesia's Personal Data Protection Law and the GDPR in Europe), you may request access to, correction of, or deletion of your personal data. Because we do not store personal data on our servers, requests regarding advertising data can be managed through your Google account/ad settings.</li>
+      </ul>
+
+      <h2>9. Children's Privacy</h2>
+      <p>The App is not directed to children under 13, and we do not knowingly collect personal data from them. If you are a parent or guardian and believe your child has provided personal data, contact us so we can address it.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this policy from time to time. The latest version will be shown on this page with its update date. By continuing to use the App after a change, you accept the updated policy.</p>
+
+      <h2>11. Contact Us</h2>
+      <p>If you have questions about this policy, contact:</p>
+      <p>devQ — Email: <a href="mailto:qj.fdevs@gmail.com">qj.fdevs@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p class="muted">© 2026 devQ — VolQ. Pengatur Volume &amp; Mode Suara.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-id').classList.toggle('active', lang === 'id');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    // Default to English only if the device language is explicitly non-Indonesian English.
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
